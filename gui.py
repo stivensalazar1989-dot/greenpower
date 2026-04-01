@@ -10,7 +10,7 @@ class GreenPowerApp:
     def __init__(self, root):
         self.root = root
         self.root.title("🌿 GreenPower - Gestión Energía Renovable")
-        self.root.geometry("1000x600")  # ← ✅ TAMAÑO COMPACTO
+        self.root.geometry("600x600")  # ← ✅ TAMAÑO COMPACTO
         # self.root.state('zoomed')    # ← ✅ DESACTIVADO
 
         self.crear_menu()
